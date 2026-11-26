@@ -3,7 +3,7 @@
 Alright ! So there was this upcoming event of mine called Haven Delhi ! and I am someone who was very very trust very new to game-dev and knew nothing, to get a headstart i needed to get my hands on some of gamedev skills ! so here is this basic 2D PLATFOMER i made to improve my skilss !
 
 ## How I Made It ?
-There is tutorial From " BRACKEYS " , previously i learnt some basics from that video and made an exact copy of it but i needed to create smth myself which i can call that it's complete made by me ! atleast the functioning  lol not the assets, those are some public assets i downloaded from itch, so I complied everything i learnt from that tutorial and whenever i got stuck i looked back at the tutorial to solve the issue !
+There is tutorial From " BRACKEYS " , previously i learnt some basics from that video and made an exact copy of it but i needed to create smth myself which i can call that it's complete made by me ! atleast the functioning  lol not the assets, those are some public assets i downloaded from itch, so I complied everything i learnt from that tutorial and whenever i got stuck i looked back at the tutorial to solve the issue ! or maybe asked GPT sometimes to debug it, i used AI nowhere else !!
 
 <img width="230" height="227" alt="Screenshot 2026-11-18 052517" src="https://github.com/user-attachments/assets/f57e7a90-c6d1-462d-98ec-60982d1a352b" />
 
